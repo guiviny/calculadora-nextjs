@@ -1,4 +1,4 @@
-# 🧮 Calculadora Responsiva
+# 🧮 Calculadora
 
 Uma calculadora moderna desenvolvida com Next.js, TypeScript e TailwindCSS.
 
