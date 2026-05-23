@@ -20,8 +20,6 @@ Uma calculadora moderna desenvolvida com Next.js, TypeScript e TailwindCSS.
 - ➕ Soma
 - ➖ Subtração
 - ✖️ Multiplicação
-- 📱 Interface responsiva
-- 🎨 Design moderno
 - ⚡ Atualização em tempo real
 
 ---
